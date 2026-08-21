@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Evan Saleh</h1>
-<h3 align="center">Front End Developer with some of flutter & Laravel</h3>
+<h3 align="center">Full stack developer with some of flutter & Laravel</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nimdar00t&label=Profile%20views&color=0e75b6&style=flat" alt="nimdar00t" /> </p>
 
