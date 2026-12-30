@@ -9,11 +9,11 @@
 
 - 🌱 I’m currently learning **Flutter & Laravel**
 
-- 👨‍💻 All of my projects are available at [Here ^_^](Here ^_^)
+- 👨‍💻 All of my projects are available here <a href="https://www.cenzojo.com"> Cenzo Jordan </a>
 
 - 💬 Ask me about **HTML, CSS, JS, Flutter, Laravel**
 
-- 📫 How to reach me **justsad@gmail.com**
+- 📫 How to reach me **info@cenzojo.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
