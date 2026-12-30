@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nimdar00t" alt="nimdar00t" /></a> </p>
 
-- 🔭 I’m currently working on [Easy Aqaba](PRIVATE)
+- 🔭 I’m currently working on [klaw](PRIVATE)
 
 - 🌱 I’m currently learning **Flutter & Laravel**
 
